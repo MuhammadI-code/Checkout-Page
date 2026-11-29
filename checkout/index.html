@@ -1,0 +1,130 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | Northstar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Top navigation and secure checkout label -->
+  <header class="site-header">
+    <a class="brand" href="#">northstar<span>.</span></a>
+    <p>🔒 Secure checkout</p>
+  </header>
+
+  <main class="checkout-page">
+    <!-- Page title and back link -->
+    <header class="page-heading">
+      <a class="back-link" href="#">← Back to shopping</a>
+      <h1>Checkout</h1>
+      <p>Almost yours. Add your details to complete your order.</p>
+    </header>
+
+    <form class="checkout-layout">
+      <!-- Left column: checkout details -->
+      <div class="checkout-form">
+        <!-- Contact details -->
+        <section class="card">
+          <h2>1. Contact details</h2>
+          <p class="section-note">Where can we reach you?</p>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        </section>
+
+        <!-- Delivery address -->
+        <section class="card">
+          <h2>2. Delivery address</h2>
+          <p class="section-note">Where should we send your order?</p>
+          <div class="field-row">
+            <div>
+              <label for="first-name">First name</label>
+              <input id="first-name" name="firstName" autocomplete="given-name" required>
+            </div>
+            <div>
+              <label for="last-name">Last name</label>
+              <input id="last-name" name="lastName" autocomplete="family-name" required>
+            </div>
+          </div>
+          <label for="address">Street address</label>
+          <input id="address" name="address" autocomplete="street-address" required>
+          <div class="field-row">
+            <div>
+              <label for="city">Town or city</label>
+              <input id="city" name="city" autocomplete="address-level2" required>
+            </div>
+            <div>
+              <label for="postcode">Postcode</label>
+              <input id="postcode" name="postcode" autocomplete="postal-code" required>
+            </div>
+          </div>
+          <label for="country">Country</label>
+          <select id="country" name="country" autocomplete="country-name" required>
+            <option value="" selected disabled>Select a country</option>
+            <option value="GB">United Kingdom</option>
+            <option value="IE">Ireland</option>
+            <option value="US">United States</option>
+            <option value="CA">Canada</option>
+            <option value="AU">Australia</option>
+          </select>
+        </section>
+
+        <!-- Payment details -->
+        <section class="card">
+          <h2>3. Payment</h2>
+          <p class="section-note">Your payment details are protected.</p>
+          <label for="card-name">Name on card</label>
+          <input id="card-name" name="cardName" autocomplete="cc-name" required>
+          <label for="card-number">Card number</label>
+          <input id="card-number" name="cardNumber" inputmode="numeric" autocomplete="cc-number" placeholder="0000 0000 0000 0000" required>
+          <div class="field-row">
+            <div>
+              <label for="expiry">Expiry date</label>
+              <input id="expiry" name="expiry" autocomplete="cc-exp" placeholder="MM / YY" required>
+            </div>
+            <div>
+              <label for="security-code">Security code</label>
+              <input id="security-code" name="securityCode" inputmode="numeric" autocomplete="cc-csc" placeholder="CVC" required>
+            </div>
+          </div>
+          <p class="payment-note">🔒 Payments are encrypted and secure</p>
+        </section>
+      </div>
+
+      <!-- Right column: order summary -->
+      <aside class="order-card">
+        <h2>Order summary</h2>
+        <div class="product">
+          <div class="product-image" aria-hidden="true">✦</div>
+          <div>
+            <h3>Everyday essentials</h3>
+            <p>Colour: Natural · Qty: 1</p>
+          </div>
+          <strong>£48.00</strong>
+        </div>
+        <label for="promo-code">Promo code</label>
+        <div class="promo-row">
+          <input id="promo-code" name="promoCode" placeholder="Enter code">
+          <button type="button" class="apply-button">Apply</button>
+        </div>
+        <p id="promo-message" class="promo-message" aria-live="polite"></p>
+        <div class="price-row"><span>Subtotal</span><span>£48.00</span></div>
+        <div class="price-row promo-discount" hidden>
+          <span>Discount (10%)</span>
+          <span>-£4.80</span>
+        </div>
+        <div class="price-row"><span>Delivery</span><span class="free-delivery">Free</span></div>
+        <div class="price-row total"><strong>Total</strong><strong>£48.00</strong></div>
+        <button class="place-order" type="submit">Place order →</button>
+        <p class="terms-note">By placing your order, you agree to our <a href="#">terms</a> and <a href="#">privacy policy</a>.</p>
+        <p class="delivery-note"><strong>Free standard delivery</strong><br>Estimated arrival in 3–5 working days</p>
+      </aside>
+    </form>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Northstar</p>
+    <a href="#">Need help?</a>
+  </footer>
+</body>
+</html>
